@@ -1,0 +1,10 @@
+/* src/index.css */
+.card-img-top {
+  object-fit: contain;
+  height: 200px;
+}
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
